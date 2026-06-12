@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /d/test_portfolio/_design)",
+      "Bash(cp -r /tmp/design_extract/test/* /d/test_portfolio/_design/)",
+      "Bash(npm -v)",
+      "Bash(npm install *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

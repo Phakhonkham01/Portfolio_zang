@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail" data-bg-color="#09090b">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="g" cx="50%" cy="35%" r="65%">
+        <stop offset="0%" stop-color="#a855f7" stop-opacity="0.45"/>
+        <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="1200" height="800" fill="#09090b"/>
+    <rect width="1200" height="800" fill="url(#g)"/>
+    <rect x="500" y="300" width="200" height="200" rx="48" fill="#a855f7"/>
+    <text x="600" y="430" font-family="Inter, sans-serif" font-size="150" font-weight="800" fill="#ffffff" text-anchor="middle">✦</text>
+  </svg>
+</template>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{background:#09090b;}
+  ::selection{background:rgba(168,85,247,0.35);color:#fff;}
+  @keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @keyframes floatOrb{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(30px,-40px) scale(1.08);}}
+  @keyframes floatOrb2{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(-40px,30px) scale(1.12);}}
+</style>
+</helmet>
+<div style="background:#09090b;color:#ededed;font-family:'Inter',system-ui,sans-serif;min-height:100vh;overflow-x:hidden;position:relative;-webkit-font-smoothing:antialiased;">
+
+  <!-- ambient grid + orbs -->
+  <div style="position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);"></div>
+  <div style="position:absolute;top:-120px;left:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,0.32),transparent 65%);filter:blur(40px);pointer-events:none;animation:floatOrb 14s ease-in-out infinite;"></div>
+  <div style="position:absolute;top:120px;right:-120px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(99,102,241,0.28),transparent 65%);filter:blur(40px);pointer-events:none;animation:floatOrb2 18s ease-in-out infinite;"></div>
+
+  <!-- nav -->
+  <header style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 32px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(9,9,11,0.55);border-bottom:1px solid rgba(255,255,255,0.06);">
+    <div style="display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-0.01em;font-size:16px;">
+      
+      <span>{{ name }}</span>
+    </div>
+    <nav style="display:flex;align-items:center;gap:28px;font-size:14px;color:rgba(237,237,237,0.7);font-weight:500;">
+      <a href="#work" style="color:inherit;text-decoration:none;transition:color .2s;" style-hover="color:#fff;">Work</a>
+      <a href="#about" style="color:inherit;text-decoration:none;transition:color .2s;" style-hover="color:#fff;">About</a>
+      <a href="#contact" style="display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,0.14);color:#fff;text-decoration:none;background:rgba(255,255,255,0.04);transition:all .2s;" style-hover="border-color:rgba(168,85,247,0.6);box-shadow:0 0 20px rgba(168,85,247,0.3);">Contact</a>
+    </nav>
+  </header>
+
+  <!-- hero -->
+  
+
+  <!-- skills marquee -->
+  <section style="position:relative;z-index:1;text-align:center;padding:120px 24px 70px;">
+    <div style="display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.04);font-size:13px;color:rgba(237,237,237,0.75);font-weight:500;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);margin-bottom:36px;">
+      <span style="width:7px;height:7px;border-radius:50%;background:#a855f7;box-shadow:0 0 10px #a855f7;"></span>
+      Available for new work
+    </div>
+    <h1 style="margin: 0; font-weight: 800; letter-spacing: -0.045em; line-height: 0.95; font-size: clamp(56px,11vw,168px); background: linear-gradient(180deg,#ffffff 30%,#9ca3af 130%); -webkit-background-clip: text; background-clip: text; color: transparent; width: 985px; height: 243px">{{ name }}</h1>
+    <p style="margin: 28px auto 0; max-width: 640px; font-size: clamp(16px,2.2vw,21px); line-height: 1.5; color: rgba(237,237,237,0.7); font-weight: 400; width: 615px; height: 70px">{{ role }} crafting tactile, future-facing interfaces where motion, light and clarity do the heavy lifting.</p>
+  </section><div style="position:relative;z-index:1;overflow:hidden;padding:22px 0;border-top:1px solid rgba(255,255,255,0.07);border-bottom:1px solid rgba(255,255,255,0.07);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);background:rgba(255,255,255,0.012);margin-bottom:120px;">
+    <div style="display:flex;width:max-content;gap:0;white-space:nowrap;animation:marquee 32s linear infinite;will-change:transform;">
+      <sc-for list="{{ skillsLoop }}" as="skill" hint-placeholder-count="16">
+        <span style="display:inline-flex;align-items:center;gap:34px;padding:0 17px;font-size:clamp(22px,3vw,34px);font-weight:600;letter-spacing:-0.02em;color:rgba(237,237,237,0.82);">
+          {{ skill }}
+          <span style="font-size:14px;color:#a855f7;">◆</span>
+        </span>
+      </sc-for>
+    </div>
+  </div>
+
+  <!-- work -->
+  <section id="work" style="position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px 130px;">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:44px;">
+      <div>
+        <div style="font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:13px;letter-spacing:0.18em;color:#a855f7;text-transform:uppercase;margin-bottom:14px;">Selected Work</div>
+        <h2 style="margin:0;font-size:clamp(34px,5vw,56px);font-weight:800;letter-spacing:-0.03em;line-height:1;">Things I've shipped.</h2>
+      </div>
+      <p style="margin:0;max-width:300px;font-size:15px;line-height:1.55;color:rgba(237,237,237,0.6);">A mix of product, brand and experimental work. Hover for the glow.</p>
+    </div>
+
+    <div style="{{ gridStyle }}">
+      <sc-for list="{{ cards }}" as="card" hint-placeholder-count="5">
+        <div style="{{ card.pos }}">
+          <a href="#" style="display:flex;flex-direction:column;height:100%;min-height:240px;border-radius:20px;overflow:hidden;text-decoration:none;color:inherit;border:1px solid rgba(255,255,255,0.08);background:linear-gradient(160deg,rgba(255,255,255,0.05),rgba(255,255,255,0.015));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .4s;" style-hover="transform:translateY(-6px);border-color:rgba(168,85,247,0.55);box-shadow:0 20px 60px -20px rgba(168,85,247,0.45),0 0 0 1px rgba(168,85,247,0.25) inset;">
+            <div style="flex:1;position:relative;min-height:120px;background-color:#0c0c10;background-image:repeating-linear-gradient(135deg,rgba(168,85,247,0.10) 0 2px,transparent 2px 13px);display:flex;align-items:flex-end;padding:16px;">
+              <span style="font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:11px;letter-spacing:0.1em;color:rgba(237,237,237,0.4);padding:4px 9px;border-radius:6px;background:rgba(9,9,11,0.6);border:1px solid rgba(255,255,255,0.07);">{{ card.shot }}</span>
+              <span style="position:absolute;top:16px;left:16px;font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:13px;color:rgba(237,237,237,0.45);">{{ card.n }}</span>
+            </div>
+            <div style="padding:20px 20px 22px;border-top:1px solid rgba(255,255,255,0.06);display:flex;align-items:flex-end;justify-content:space-between;gap:12px;">
+              <div>
+                <div style="font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#a855f7;margin-bottom:8px;">{{ card.category }}</div>
+                <div style="font-size:clamp(18px,2.4vw,24px);font-weight:700;letter-spacing:-0.02em;line-height:1.1;">{{ card.title }}</div>
+              </div>
+              <span style="flex-shrink:0;display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,0.14);color:#fff;font-size:16px;transition:all .3s;" style-hover="background:#a855f7;border-color:#a855f7;box-shadow:0 0 18px rgba(168,85,247,0.6);">↗</span>
+            </div>
+          </a>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section id="about" style="position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px 130px;">
+    <div style="{{ aboutGrid }}">
+      <div>
+        <div style="font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:13px;letter-spacing:0.18em;color:#a855f7;text-transform:uppercase;margin-bottom:18px;">About</div>
+        <h2 style="margin:0 0 28px;font-size:clamp(30px,4.2vw,48px);font-weight:800;letter-spacing:-0.03em;line-height:1.05;">Designing at the edge of light and interface.</h2>
+        <p style="margin:0 0 18px;font-size:17px;line-height:1.7;color:rgba(237,237,237,0.72);">I'm a {{ role }} who treats every screen as a surface for depth — glass, glow and motion used with restraint to make complex products feel effortless.</p>
+        <p style="margin:0 0 32px;font-size:17px;line-height:1.7;color:rgba(237,237,237,0.72);">Over the past decade I've partnered with startups and studios to ship work that's as considered under the hood as it is on the surface. Currently exploring spatial UI and generative systems.</p>
+        <div style="display:flex;gap:40px;flex-wrap:wrap;">
+          <div>
+            <div style="font-size:34px;font-weight:800;letter-spacing:-0.03em;background:linear-gradient(180deg,#fff,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent;">10+</div>
+            <div style="font-size:13px;color:rgba(237,237,237,0.55);margin-top:4px;">Years designing</div>
+          </div>
+          <div>
+            <div style="font-size:34px;font-weight:800;letter-spacing:-0.03em;background:linear-gradient(180deg,#fff,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent;">60+</div>
+            <div style="font-size:13px;color:rgba(237,237,237,0.55);margin-top:4px;">Products shipped</div>
+          </div>
+          <div>
+            <div style="font-size:34px;font-weight:800;letter-spacing:-0.03em;background:linear-gradient(180deg,#fff,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent;">∞</div>
+            <div style="font-size:13px;color:rgba(237,237,237,0.55);margin-top:4px;">Pixels nudged</div>
+          </div>
+        </div>
+      </div>
+      <div style="position:relative;min-height:380px;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);background-color:#0c0c10;background-image:repeating-linear-gradient(135deg,rgba(168,85,247,0.12) 0 2px,transparent 2px 16px);box-shadow:0 30px 80px -30px rgba(168,85,247,0.4);display:flex;align-items:center;justify-content:center;">
+      <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,rgba(168,85,247,0.18),transparent 60%);"></div>
+        <span style="position:relative;font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:13px;letter-spacing:0.08em;color:rgba(237,237,237,0.5);padding:8px 14px;border-radius:8px;background:rgba(9,9,11,0.65);border:1px solid rgba(255,255,255,0.08);">headshot →</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer id="contact" style="position:relative;z-index:1;border-top:1px solid rgba(255,255,255,0.08);padding:90px 24px 50px;text-align:center;">
+    <div style="position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:600px;height:300px;background:radial-gradient(ellipse at bottom,rgba(168,85,247,0.22),transparent 70%);filter:blur(30px);pointer-events:none;"></div>
+    <div style="position:relative;max-width:900px;margin:0 auto;">
+      <div style="font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:13px;letter-spacing:0.18em;color:#a855f7;text-transform:uppercase;margin-bottom:20px;">Get in touch</div>
+      <h2 style="margin:0 0 50px;font-size:clamp(36px,6vw,72px);font-weight:800;letter-spacing:-0.04em;line-height:1;">Let's build something luminous.</h2>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;margin-bottom:70px;">
+        <sc-for list="{{ socials }}" as="social" hint-placeholder-count="4">
+          <a href="{{ social.href }}" style="font-size:clamp(28px,5vw,52px);font-weight:700;letter-spacing:-0.03em;color:rgba(237,237,237,0.85);text-decoration:none;border-bottom:2px solid transparent;line-height:1.25;transition:color .25s,border-color .25s;" style-hover="color:#fff;border-color:#a855f7;">{{ social.label }}</a>
+        </sc-for>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;padding-top:28px;border-top:1px solid rgba(255,255,255,0.07);font-size:13px;color:rgba(237,237,237,0.45);">
+        <span>© 2026 {{ name }}. All rights reserved.</span>
+        <span>Designed in the dark.</span>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;name&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Phakonekham Vongsouvanh&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;role&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Product Designer&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = { w: typeof window !== 'undefined' ? window.innerWidth : 1280 };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ w: window.innerWidth });
+    window.addEventListener('resize', this._onResize);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+  }
+
+  renderVals() {
+    const w = this.state.w;
+    const mobile = w < 760;
+    const name = this.props.name ?? 'Phakonekham Vongsouvanh';
+    const role = this.props.role ?? 'Product Designer';
+
+    const skills = ['Product Design','UX Research','Prototyping','Design Systems',
+      'Motion','Branding','Front-End','Typography','3D & Spatial','Accessibility'];
+
+    const baseCards = [
+      { n:'01', category:'Featured', title:'Nebula Banking App', shot:'product shot',
+        pos:{ gridColumn:'1 / 3', gridRow:'1 / 3' } },
+      { n:'02', category:'Web', title:'Aurora Marketing Site', shot:'web screenshot',
+        pos:{ gridColumn:'3 / 4', gridRow:'1 / 2' } },
+      { n:'03', category:'Brand', title:'Pulse Identity', shot:'brand board',
+        pos:{ gridColumn:'3 / 4', gridRow:'2 / 3' } },
+      { n:'04', category:'Mobile', title:'Drift Travel', shot:'app shot',
+        pos:{ gridColumn:'1 / 2', gridRow:'3 / 4' } },
+      { n:'05', category:'Product', title:'Vertex Dashboard', shot:'dashboard shot',
+        pos:{ gridColumn:'2 / 4', gridRow:'3 / 4' } },
+    ];
+
+    const cards = baseCards.map(c => ({ ...c, pos: mobile ? {} : c.pos }));
+
+    const gridStyle = {
+      display: 'grid',
+      gap: '18px',
+      gridTemplateColumns: mobile ? '1fr' : 'repeat(3, 1fr)',
+      gridAutoRows: mobile ? 'minmax(240px, auto)' : 'minmax(230px, 1fr)',
+    };
+
+    const aboutGrid = {
+      display: 'grid',
+      gap: mobile ? '40px' : '72px',
+      gridTemplateColumns: mobile ? '1fr' : '1.05fr 0.95fr',
+      alignItems: 'center',
+    };
+
+    return {
+      name, role,
+      cards,
+      gridStyle,
+      aboutGrid,
+      skillsLoop: [...skills, ...skills],
+      socials: [
+        { label: 'Email', href: 'mailto:hello@example.com' },
+        { label: 'LinkedIn', href: '#' },
+        { label: 'Twitter / X', href: '#' },
+        { label: 'Dribbble', href: '#' },
+        { label: 'GitHub', href: '#' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
